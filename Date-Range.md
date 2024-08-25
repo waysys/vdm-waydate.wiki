@@ -63,5 +63,5 @@ not overlap(range1, range2) = forall date & not inRange(range1, date) or not inR
 |  =  |   <contraditon> |
 |     | false |
 |  =  |   <both case 1 and case 2 false> |
-|     | not overlap(range1, range2) and not exits date & inRange(range1, date) and inRange(range2, date) |
+|     | not overlap(range1, range2) and not exists date & inRange(range1, date) and inRange(range2, date) |
 
