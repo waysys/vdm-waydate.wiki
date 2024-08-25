@@ -1,6 +1,4 @@
-# DataRange 
-
-## Function: overlaps
+# Function: overlaps
 
 ```vdm-sl
 overlaps: DateRange * DateRange -> bool
