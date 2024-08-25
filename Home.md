@@ -7,6 +7,8 @@ This site contains the proofs for the WayDate specification.  WayDate is a libra
 
 ## Month
 
+[createFromMonths functions](https://github.com/waysys/vdm-waydate/wiki/Months)
+
 ## Date Range
 [overlaps function](https://github.com/waysys/vdm-waydate/wiki/Date-Range)
 
