@@ -28,7 +28,7 @@ not overlap(range1, range2) = forall date & not inRange(range1, date) or not inR
 | **Proof**    | Proof Obligation 1 |
 | --- | --- |
 |     | overlap(range1, range2) = true
-|  =  |   <definition of overlap>          
+|  =  |   < definition of overlap >          
 |     | range1.first <= range2.last and range2.first <= range1.last
 |     |     |
 | Case |assume range2.first >= range1.first and date = range2.first |
@@ -38,23 +38,23 @@ not overlap(range1, range2) = forall date & not inRange(range1, date) or not inR
 |     | exists date & inRange(range1, date) and inRange(range2, date)
 |     |     |
 | Case  |  assume range2.first < range1.first and date = range1.first |
-|  =  |   <introduce exists; case assumption>
+|  =  |   < introduce exists; case assumption >
 |     | exists date & range2.first < date <= range2.last
-|  =  |   <definition of inrange; range2.first is in range2 by definitoon>
+|  =  |   < definition of inrange; range2.first is in range2 by definition > 
 |     | exists date & inRange(range1, date) and inRange(range2, date)
-|  =  |   <first and second cases>
+|  =  |   < first and second cases>
 |     | exists date & inRange(range1, date) and inRange(range2, date)
 
 |  **Proof**   | Proof Obligation 2  |
 | --- | --- |
 |     | not overlao(range1, range2) and exists date & inRange(range1, date) and inRange(range2, date) |
-|  =  |   <definition of overlap> |
+|  =  |   < definition of overlap > |
 |     | range1.last < range2.first or range1.first > range2.last |
-|  =  |   <assumption> |
+|  =  |   < assumption > |
 |     | inRange(range1, date) and inRange(range2, date) |
-|  =  |   <definition of inRange> |
+|  =  |   < definition of inRange > |
 |     | date >= range1.first and date <= range1.last and date >= range2.first and date <= range2.last |
-|  =  |   <case 1> |
+|  =  |   < case 1 > |
 |     | date <= range1.last < range2.first and date >= range2.first |
 |  =  |   < contradiction >  |
 |     | false |
