@@ -16,16 +16,16 @@ If two ranges overlap, then there is a date that is in both ranges.
 
 overlap(range1, range2) = exists date & inRange(range1, date) and inRange(range2, date)
 
-## Proof Obligaton 2
+## Proof Obligation 2
 
 If they do not overlap,
 then there is no date that is in both ranges.
 
 not overlap(range1, range2) = forall date & not inRange(range1, date) or not inRange(range2, date)
 
-## Proof 1 by cases
+## Proofs
 
-|     |  |
+| **Proof**    | Proof Obligation 1 |
 | --- | --- |
 |     | overlap(range1, range2) = true
 |  =  |   <definition of overlap>          
@@ -42,12 +42,10 @@ not overlap(range1, range2) = forall date & not inRange(range1, date) or not inR
 |     | exists date & range2.first < date <= range2.last
 |  =  |   <definition of inrange; range2.first is in range2 by definitoon>
 |     | exists date & inRange(range1, date) and inRange(range2, date)
-
 |  =  |   <first and second cases>
 |  =  | exists date & inRange(range1, date) and inRange(range2, date)
 
-## Proof 2
-|     |   |
+|  **Proof**   | Proof Obligation 2  |
 | --- | --- |
 |     | not overlao(range1, range2) and exists date & inRange(range1, date) and inRange(range2, date) 
 |  =  |   <definition of overlap>
