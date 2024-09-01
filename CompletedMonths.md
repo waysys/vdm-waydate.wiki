@@ -1,4 +1,4 @@
-# CompletedMonths - computations involving months and years
+Number of months since January 1601 involved in a month-year.
 
 ## Definiton: Completed Months 
 
