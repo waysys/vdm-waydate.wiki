@@ -1,4 +1,6 @@
-# Function: CreateFromMonths - conversion from completed months to month and year
+# Function: CreateFromMonths 
+
+Conversion from completed months to month and year.
 
 Create a MonthYear from the completed months.
 
