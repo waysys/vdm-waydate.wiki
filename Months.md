@@ -3,11 +3,12 @@
 Create a MonthYear from the completed months.
 
 ```vdm-sl
+-- createFromMonths converts completed months to the equivalent month and year. 
 createFromMonths: int -> MonthYear
 createFromMonths(months) ==
     let
-        year = intToYear(months div 12 + MinYear),
-        month = intToMonth(months mod 12 + 1)
+        year = months div 12 + MinYear,
+        month = months mod 12 + 1
     in
         create(month, year)
 pre 0 <= months and months <= MaxCompletedMonths
