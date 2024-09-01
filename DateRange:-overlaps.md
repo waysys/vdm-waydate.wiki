@@ -1,4 +1,4 @@
-# Function: overlaps
+Return true if two date ranges have at least one date in common.
 
 ```vdm-sl
 overlaps: DateRange * DateRange -> bool
@@ -60,6 +60,6 @@ not overlap(range1, range2) = forall date & not inRange(range1, date) or not inR
 |     | date <= range1.first > range2.last and date <= range2.last |
 |  =  |   < contradiction >  |
 |     | false |
-|  =  |   <both case 1 and case 2 false> |
+|  =  |   < both case 1 and case 2 false > |
 |     | not overlap(range1, range2) and not exists date & inRange(range1, date) and inRange(range2, date) |
 
