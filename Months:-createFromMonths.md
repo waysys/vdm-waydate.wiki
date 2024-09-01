@@ -1,6 +1,6 @@
 Conversion from completed months to month-year.
 
-## Definition: CreateFromMonths 
+## Definition: createFromMonths 
 
 ```vdm-sl
 -- createFromMonths converts completed months to the equivalent month and year. 
