@@ -10,13 +10,23 @@ overlaps(range1, range2) ==
    else true;
 ```
 
-## Proof Obligation 1
+## Proof Obligations
 
-If two ranges overlap, then there is a date that is in both ranges.  
+### Proof Obligation 1
 
+#### Given:
+
+Two ranges overlap 
+
+#### Prove: 
+
+Then there is a date that is in both ranges.  
+
+```vdm-sl
 overlap(range1, range2) = exists date & inRange(range1, date) and inRange(range2, date)
+```
 
-## Proof Obligation 2
+### Proof Obligation 2
 
 If they do not overlap,
 then there is no date that is in both ranges.
