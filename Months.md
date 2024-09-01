@@ -18,6 +18,12 @@ post isMonthYear(RESULT) and completedMonths(RESULT) = months;
 
 ### Proof Obligation 1
 
+#### Given:
+
+true
+
+#### Prove:
+
 ```vdm-sl
 createFromMonths(0) = mk_MonthYear(1, 1601)
 ```
