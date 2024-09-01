@@ -1,8 +1,6 @@
 # Function: CreateFromMonths 
 
-Conversion from completed months to month and year.
-
-Create a MonthYear from the completed months.
+Conversion from completed months to month-year.
 
 ```vdm-sl
 -- createFromMonths converts completed months to the equivalent month and year. 
