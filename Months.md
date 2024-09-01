@@ -59,9 +59,9 @@ completedMonths(monthYear) = months
 
 | **Proof** | Proof Obligation 2 |
 | ---       | --- |
-|           | createFromMonths(months) = monthYear |
-| =>        |    < completed months function > |
-|           | 12 * (MonthYear.year - MinYear) + (MonthYear.month - 1) = mnth |
+|           | completedMonths(monthYear)  |
+| =        |    < completedMonths function definition > |
+|           | 12 * (MonthYear.year - MinYear) + (MonthYear.month - 1)  |
 | =         |    < substitution from createFromMonths > |
 |           | 12 * (months div 12 + MinYear - MinYear) + (months mod 12 + 1 -1) = |
 | =         |    < simplification > |
