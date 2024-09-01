@@ -63,29 +63,29 @@ completedMonths(month + 1, year) = completedMonth(1, year + 1)
 | **Proof** | Proof Obligation 1|
 | --- | ---                     |
 |     | completedMonths(create(1, 1601) |
-| =   | <substitution in function>    |
+| =   | < substitution in function >    |
 |     | 12 * (1601 - 1601) + (1 - 1) |
-| =   | <reduction> |
+| =   | < reduction > |
 |     | 12 * 0 + 0 |
-| =   | <reduction> |
+| =   | < reduction > |
 |     | 0 |
 
 | **Proof** | Proof Obligation 2 |
 | --- | --- |
 |     | coompletedMonths(month + 1, year) |
-| =   | <substitution in function> |
+| =   | < substitution in function > |
 |     | 12 * (year - MinYear) + (month + 1 - 1) |
-| =   | <rearrangement> |
+| =   | < rearrangement > |
 |     | (12 * (year - MinYear) + (month - 1) + 1 |
-| =   | <substitution> |
+| =   | < substitution > |
 |     | completedMonths(month, year) + 1
 
 | **Proof** | Proof Obligation 3 |
 | --- | --- |
 |     | completedMonths(month + 1, year) |
-| =   |   <substitution>
+| =   |   < substitution >
 |     | 12 * (year - MinYear) + (month + 1 - 1) |
-| =   |   <rearrangement and month = 12> |
+| =   |   < rearrangement and month = 12 > |
 |     | 12 * (year + 1 - MinYear) + (1 - 1) |
-| =   |   <substitution> |
+| =   |   < substitution > |
 |     | completedMonths(1, year + 1)
