@@ -1,6 +1,6 @@
 Number of months since January 1601 involved in a month-year.
 
-## Definiton: Completed Months 
+## Definition: completedMonths 
 
 Given a number of months and a year on or after January, 1601, the completed months are the number of months from January, 1601, until (but not including) the specified month and year.
 
@@ -12,8 +12,6 @@ for (month, year) where 1 <= month < 12,
 for (month, year) where month = 12,  
     completedMonths(month + 1, year) = completedMonths(1, year+1)
 ```
-
-## Function
 
 ```vdm-sl
 Minyear = 1601
@@ -29,7 +27,8 @@ completedMonths(monthYear) ==
 
 ## Proof Obligations
 
-### Proof Oblication 1
+### Proof Obligation 1
+
 #### Given:
 ```vdm-sl
 firstMonthYear = create(1, 1601)
