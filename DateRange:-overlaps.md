@@ -1,5 +1,7 @@
 Return true if two date ranges have at least one date in common.
 
+## Definition: overlaps
+
 ```vdm-sl
 overlaps: DateRange * DateRange -> bool
 overlaps(range1, range2) ==
