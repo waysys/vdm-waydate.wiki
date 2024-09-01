@@ -50,15 +50,15 @@ completedMonths(monthYear) = months
 | **Proof** | Proof Obligation 1 |
 | ---       | --- |
 |           | createFromMonths(0) |
-| =         |    <substitution> |
+| =         |    < substitution > |
 |           | year = 0 div 12 + MinYear; month = 0 mod 12 + 1 |
-| =         |    <definition of createFromMonth> |
+| =         |    < definition of createFromMonth > |
 |           | year = MinYear; month = 1; create(1, MinYear) |
-| =         |    <definition of create, MinYear> |
+| =         |    < definition of create, MinYear > |
 |           | mk_MonthYear(1, 1601) |
 
 | **Proof** | Proof Obligation 2 |
 | ---       | --- |
-|           | createFromMonths(months) |
-| =         |    <function invocation> |
-|           | 
+|           | createFromMonths(months) = monthYear |
+| =         |    < function invocation > |
+|           | |
