@@ -7,7 +7,7 @@ This site contains the proofs for the WayDate specification.  WayDate is a libra
 
 ## Month
 
-[createFromMonths function](https://github.com/waysys/vdm-waydate/wiki/Months)
+[createFromMonths function](https://github.com/waysys/vdm-waydate/wiki/CreatedFromMonths)
 
 [completedMonths functions](https://github.com/waysys/vdm-waydate/wiki/CompletedMonths)
 
