@@ -39,7 +39,7 @@ MaxCompleteMonths = completedMonths(mk_MonthYear(12, MaxYear))
 monthYear = createFromMonths(months)
 ```
 
-### Prove:
+#### Prove:
 
 ```vdm-sl
 completedMonths(monthYear) = months
@@ -60,5 +60,11 @@ completedMonths(monthYear) = months
 | **Proof** | Proof Obligation 2 |
 | ---       | --- |
 |           | createFromMonths(months) = monthYear |
-| =         |    < function invocation > |
-|           | |
+| =>        |    < completed months function > |
+|           | 12 * (MonthYear.year - MinYear) + (MonthYear.month - 1) = mnth |
+| =         |    < substitution from createFromMonths > |
+|           | 12 * (months div 12 + MinYear - MinYear) + (months mod 12 + 1 -1) = |
+| =         |    < simplification > |
+|           | 12 * (months div 12) + (months mod 12) |
+| =         |    < definition of integer division > |
+|           | months |
